@@ -2,4 +2,4 @@ module github.com/goloop/mux
 
 go 1.25
 
-require github.com/goloop/resp/v2 v2.4.0
+require github.com/goloop/resp/v2 v2.4.1
